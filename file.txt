@@ -1,0 +1,1 @@
+Hello , this is a sample text for the GitHub - git version control tutorial !
